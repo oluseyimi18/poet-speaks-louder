@@ -6,8 +6,6 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { site } from "@/lib/site";
 
 const HERO_SLIDES = [
-  "/photos/slider/002.jpg",
-  "/photos/slider/002 copy.jpg",
   "/photos/slider/003.jpg",
   "/photos/slider/004.jpg",
   "/photos/slider/009.jpg",
@@ -92,7 +90,7 @@ export default function Hero() {
               href="#programmes"
               className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-amber px-6 text-sm font-bold text-ink transition-colors hover:bg-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber"
             >
-              Explore our programmes <span aria-hidden="true">↗</span>
+              Explore our programs <span aria-hidden="true">↗</span>
             </a>
             <a
               href={site.joinUrl}

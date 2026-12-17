@@ -5,15 +5,24 @@ import type { GalleryCategory, GalleryPhoto } from "@/lib/gallery";
 import { site } from "@/lib/site";
 
 function selectPhoto(categories: GalleryCategory[], index: number): GalleryPhoto | undefined {
+  if (index === 0) {
+    return { src: "/photos/programmes/psl-global-community.jpg", alt: "PSL Global Community members gathered together", width: 1600, height: 1200 };
+  }
+  if (index === 1) {
+    return { src: "/photos/programmes/spoken-word-bootcamp.jpg", alt: "A Spoken Word Bootcamp writing session", width: 1600, height: 1200 };
+  }
+  if (index === 2) {
+    return { src: "/photos/programmes/in-the-beginning.jpg", alt: "In the Beginning Was the Word workshop participants in New York", width: 1600, height: 1200 };
+  }
   const bySlug = (slug: string) => categories.find((c) => c.slug === slug)?.photos ?? [];
   const selections = [
     bySlug("lagos"),
-    bySlug("new-york"),
     bySlug("lagos"),
+    bySlug("new-york"),
     bySlug("loud-and-clear"),
   ];
   const photos = selections[index];
-  return photos?.[index === 3 ? 7 : index === 2 ? 10 : index === 1 ? 5 : 2] ?? photos?.[0];
+  return photos?.[index === 3 ? 7 : index === 2 ? 10 : index === 1 ? 13 : 13] ?? photos?.[0];
 }
 
 export default function Programmes({ categories }: { categories: GalleryCategory[] }) {
@@ -26,7 +35,7 @@ export default function Programmes({ categories }: { categories: GalleryCategory
             Every voice <em className="text-flame">has a story.</em>
           </h2>
           <p className="text-muted-foreground mt-7 max-w-2xl text-lg leading-relaxed">
-            From the first line on a page to the courage of standing before an audience, our programmes make room for creative growth.
+            From the first line on a page to the courage of standing before an audience, our programs make room for creative growth.
           </p>
         </Reveal>
       </div>
@@ -37,7 +46,7 @@ export default function Programmes({ categories }: { categories: GalleryCategory
               <Reveal className={`relative ${index === 0 || index === 2 ? "lg:h-full" : ""}`}>
                 <EditorialPhoto
                   photo={selectPhoto(categories, index)}
-                  alt={index === 3 ? "Young participants at the Loud and Clear workshop in Chicago" : index === 2 ? "A Poets Speak Louder creative workshop in Lagos" : index === 1 ? "Poets Speak Louder workshop event in New York" : "Poets Speak Louder creative community event in Lagos"}
+                  alt={index === 3 ? "Young participants at the Loud and Clear workshop in Chicago" : index === 2 ? "Participants at the In the Beginning Was the Word workshop in New York" : index === 1 ? "Spoken Word Bootcamp writing session" : "PSL Global Community members gathered together"}
                   className={`w-full ${index === 0 || index === 2 ? "aspect-[5/4] lg:h-full lg:aspect-auto" : index % 2 ? "aspect-[4/5]" : "aspect-[5/4]"}`}
                   sizes="(min-width: 1024px) 46vw, 100vw"
                 />
@@ -47,6 +56,11 @@ export default function Programmes({ categories }: { categories: GalleryCategory
                 <h3 className="mt-5 !text-[clamp(2.8rem,5vw,5rem)] !leading-[1] !tracking-[-0.045em]">{p.title}</h3>
                 <p className="mt-7 font-display text-xl italic leading-snug text-brand-deep md:text-2xl">{p.text}</p>
                 <p className="text-muted-foreground mt-6 leading-[1.9]">{p.details}</p>
+                {p.notice && (
+                  <p className="mt-5 border-l-2 border-flame pl-4 text-sm leading-relaxed text-brand-deep">
+                    {p.notice}
+                  </p>
+                )}
                 {p.topics && (
                   <div className="mt-7">
                     <p className="eyebrow text-clay mb-3">What we explore</p>

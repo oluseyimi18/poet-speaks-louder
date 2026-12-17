@@ -92,6 +92,11 @@ export default function SiteHeader() {
               {site.instagram.handle}
             </a>
             {" · "}
+            TikTok{" "}
+            <a href={site.tiktok.url} target="_blank" rel="noopener noreferrer" className="text-foreground">
+              {site.tiktok.handle}
+            </a>
+            {" · "}
             <a href={`mailto:${site.email}`} className="text-foreground">
               {site.email}
             </a>

@@ -4,6 +4,7 @@ export const navItems: NavItem[] = [
   { href: "#about", label: "About" },
   { href: "#programmes", label: "Programs" },
   { href: "#gallery", label: "Gallery" },
+  { href: "#testimonials", label: "Testimonials" },
   { href: "#involved", label: "Get Involved" },
 ];
 
@@ -30,6 +31,12 @@ export const about = {
     "To create spaces where creative capacities can be discovered, nurtured, strengthened and fully expressed.",
 };
 
+export const founderBio = [
+  "Dr. Fortunate is a gifted writer, academic scholar, youth advocate, and spoken word minister born and raised in Brooklyn, New York with Nigerian heritage. She is currently based in Chicago, Illinois where she recently completed a doctoral degree in Human Development and Social Policy at Northwestern University.",
+  "In 2021, during the first year of her doctoral program, Dr. Fortunate began using her gift of spoken word poetry to spread the message of Christ on social media, which eventually opened the door to speaking at worship gatherings and other events. On October 27th 2023, she received instruction from the Lord to officially launch Poets Speak Louder, a ministry that began as just a few poets meeting online to build their craft in community. Eventually, the ministry evolved into an organization with an international community, in-person events across countries and cities for children and adults, and virtual programs that connect poets and spoken word artists who all have a heart to glorify God with their gifts.",
+  "As a creative storyteller, Dr. Fortunate's words bring healing, encouragement, conviction, and revelation, all while reflecting the heart of God. Built on the foundation of the Word of God and prayer, she has an intense desire for God's power to flow through every word she speaks. Her tongue is the pen of a ready writer and she speaks the words of the Father.",
+];
+
 export type Programme = {
   id: string;
   roman: string;
@@ -37,6 +44,7 @@ export type Programme = {
   title: string;
   text: string;
   details: string;
+  notice?: string;
   topics?: string[];
   fact: string;
   imageAlt: string;
@@ -61,7 +69,9 @@ export const programmes: Programme[] = [
     title: "Spoken Word Bootcamp",
     text: "A focused four-month learning experience for people ready to develop their writing, voice and confidence.",
     details:
-      "Across 16 guided sessions, participants work through writing, delivery, discussion, Bible study, prayer and coaching. The bootcamp is designed to help each participant strengthen their craft and communicate with greater clarity and conviction. Participants who complete the programme receive a certificate.",
+      "Across 16 guided sessions, participants work through writing, delivery, discussion, Bible study, prayer and coaching. The bootcamp is designed to help each participant strengthen their craft and communicate with greater clarity and conviction. Participants who complete the program receive a certificate.",
+    notice:
+      "Applications for new participants open in November or early December, with the program taking place from January-April. Connect with our Global Community or follow us on social media to be notified when the next cohort opens.",
     fact: "3 cohorts · 60 participants from 5 countries.",
     imageAlt: "Spoken Word Bootcamp participants taking part in a virtual learning session",
   },
@@ -72,7 +82,7 @@ export const programmes: Programme[] = [
     title: "In the Beginning Was the Word",
     text: "An immersive workshop exploring the relationship between faith, inspiration, writing and spoken-word delivery.",
     details:
-      "The experience brings together practical writing and delivery training, teaching on the foundation of creative gifts in the Word, conversations with seasoned ministers and an open mic. It gives participants space to ask questions, practise their craft and explore how spoken word can communicate faith in different settings.",
+      "The experience brings together practical writing and delivery training, teaching on the foundation of creative gifts in the Word, conversations with seasoned ministers and an open mic. It gives participants space to ask questions, practice their craft and explore how spoken word can communicate faith in different settings.",
     topics: [
       "Demystifying the Idea of Inspiration",
       "Hearing God's Word",
@@ -90,7 +100,7 @@ export const programmes: Programme[] = [
     title: "The First Mic",
     text: "Helping children and young people find the confidence to express themselves and speak clearly.",
     details:
-      "Through creative writing and public-speaking workshops delivered with schools, churches and community organisations, young participants are encouraged to explore their ideas, shape their words and practise sharing them with an audience. The programme creates an encouraging first stage for emerging voices.",
+      "Through creative writing and public-speaking workshops delivered with schools, churches and community organizations, young participants are encouraged to explore their ideas, shape their words and practice sharing them with an audience. The program creates an encouraging first stage for emerging voices.",
     fact: "Loud & Clear, Chicago · September 2026 · nearly 30 children aged 8–14.",
     imageAlt: "Children participating in The First Mic Loud and Clear public-speaking workshop",
   },

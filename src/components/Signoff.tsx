@@ -7,7 +7,7 @@ export default function Signoff() {
       <div className="wrap">
         <Reveal>
           <p className="font-display m-0 max-w-[16ch] text-[clamp(2.2rem,8vw,6rem)] leading-[1.02] tracking-[-0.03em]">
-            Speak <em className="text-flame font-normal italic">louder</em> than the dark.
+            Speak <em className="text-flame font-normal italic">louder</em> than the darkness.
           </p>
         </Reveal>
 
@@ -27,6 +27,15 @@ export default function Signoff() {
               className="text-ink-foreground/70 hover:text-ink-foreground"
             >
               Instagram {site.instagram.handle}
+            </a>
+            <br />
+            <a
+              href={site.tiktok.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-foreground/70 hover:text-ink-foreground"
+            >
+              TikTok {site.tiktok.handle}
             </a>
           </RevealItem>
           <RevealItem>

@@ -15,6 +15,7 @@ export const site = {
   email: "poetsspeaklouder@gmail.com",
   joinUrl: "https://bit.ly/PSLCOM",
   instagram: { handle: "@Poetsspeaklouder", url: "https://www.instagram.com/poetsspeaklouder" },
+  tiktok: { handle: "@poetsspeaklouder", url: "https://www.tiktok.com/@poetsspeaklouder" },
   address: { locality: "Chicago", region: "IL", country: "US" },
   // The Give section displays these. Confirm with the client that she wants them public.
   giving: {

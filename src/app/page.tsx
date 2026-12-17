@@ -1,4 +1,5 @@
 import About from "@/components/About";
+import Founder from "@/components/Founder";
 import Gallery from "@/components/Gallery";
 import GetInvolved from "@/components/GetInvolved";
 import Hero from "@/components/Hero";
@@ -7,6 +8,7 @@ import Programmes from "@/components/Programmes";
 import QuoteStats from "@/components/QuoteStats";
 import SiteHeader from "@/components/SiteHeader";
 import Signoff from "@/components/Signoff";
+import Testimonials from "@/components/Testimonials";
 import { getGalleryCategories } from "@/lib/gallery";
 
 export default async function HomePage() {
@@ -25,6 +27,8 @@ export default async function HomePage() {
         <About categories={categories} />
         <Programmes categories={categories} />
         <Gallery categories={categories} />
+        <Founder />
+        <Testimonials />
         <GetInvolved />
         <Signoff />
       </main>
