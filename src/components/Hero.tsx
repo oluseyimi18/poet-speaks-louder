@@ -6,24 +6,24 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { site } from "@/lib/site";
 
 const HERO_SLIDES = [
-  "/photos/slider/003.jpg",
-  "/photos/slider/004.jpg",
-  "/photos/slider/009.jpg",
   "/photos/slider/011.jpg",
-  "/photos/slider/022.jpg",
+  "/photos/slider/003.jpg",
   "/photos/slider/024.jpg",
-  "/photos/slider/031.jpg",
-  "/photos/slider/032.jpg",
+  "/photos/slider/022.jpg",
   "/photos/slider/035.jpg",
-  "/photos/slider/037.jpg",
+  "/photos/slider/004.jpg",
   "/photos/slider/042.jpg",
-  "/photos/slider/047.jpg",
+  "/photos/slider/009.jpg",
+  "/photos/slider/image.png",
+  "/photos/slider/031.jpg",
   "/photos/slider/055.jpg",
+  "/photos/slider/032.jpg",
   "/photos/slider/056.jpg",
+  "/photos/slider/047.jpg",
   "/photos/slider/060.jpg",
   "/photos/slider/067.jpg",
+  "/photos/slider/037.jpg",
   "/photos/slider/075.jpg",
-  "/photos/slider/image.png",
 ];
 
 export default function Hero() {

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { MenuIcon } from "lucide-react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
 import { navItems } from "@/lib/content";
@@ -34,17 +35,19 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a href="#involved" className={buttonVariants({ className: "bg-ink border-ink hidden sm:inline-flex" })}>
+          <a href="#involved" className={buttonVariants({ className: "bg-ink border-ink hidden lg:inline-flex" })}>
             Give
           </a>
           <Button
             variant="outline"
-            className="lg:hidden"
+            size="icon"
+            className="min-h-11 min-w-11 lg:hidden"
             onClick={() => setOpen(true)}
+            aria-label="Open menu"
             aria-expanded={open}
             aria-controls="site-menu"
           >
-            Menu
+            <MenuIcon aria-hidden="true" />
           </Button>
         </div>
       </div>
@@ -52,7 +55,7 @@ export default function SiteHeader() {
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetContent
           id="site-menu"
-          side="top"
+          side="left"
           aria-label="Site menu"
           className="h-dvh gap-0 overflow-y-auto rounded-none border-0 pt-[env(safe-area-inset-top,0px)] pb-8 sm:max-w-none"
         >
@@ -67,7 +70,7 @@ export default function SiteHeader() {
               {logo}
             </a>
           </div>
-          <nav aria-label="Main" className="wrap mt-7 grid gap-0.5">
+          <nav aria-label="Main" className="wrap mt-7 grid gap-3">
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -78,11 +81,7 @@ export default function SiteHeader() {
                 {item.label}
               </a>
             ))}
-            <a
-              href="#involved"
-              onClick={() => setOpen(false)}
-              className="hover:text-flame font-display text-[clamp(2rem,7vw,4.5rem)] leading-[1.15] no-underline hover:italic"
-            >
+            <a href="#involved" onClick={() => setOpen(false)} className={buttonVariants({ className: "mt-3 w-full bg-ink border-ink" })}>
               Give
             </a>
           </nav>

@@ -12,7 +12,7 @@ function selectPhoto(categories: GalleryCategory[], index: number): GalleryPhoto
     return { src: "/photos/programmes/spoken-word-bootcamp.jpg", alt: "A Spoken Word Bootcamp writing session", width: 1600, height: 1200 };
   }
   if (index === 2) {
-    return { src: "/photos/programmes/in-the-beginning.jpg", alt: "In the Beginning Was the Word workshop participants in New York", width: 1600, height: 1200 };
+    return { src: "/photos/slider/055.jpg", alt: "In the Beginning Was the Word workshop participants in New York", width: 2200, height: 1650 };
   }
   const bySlug = (slug: string) => categories.find((c) => c.slug === slug)?.photos ?? [];
   const selections = [
